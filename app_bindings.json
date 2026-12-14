@@ -1,0 +1,55 @@
+{
+  "default_interface": "JIO (192.168.29.57)",
+  "default_interface_ref": {
+    "id": "{CE7D98E1-E058-41F4-9455-26C5FB2DE8DB}",
+    "name": "JIO",
+    "last_ip": "192.168.29.57",
+    "label": "JIO (192.168.29.57)"
+  },
+  "drain_timeout": "seconds10",
+  "isolation": {
+    "strict_ipv6_guard": true,
+    "bypass_lan": false
+  },
+  "apps": [
+    {
+      "path": "C:\\Program Files\\BraveSoftware\\Brave-Origin\\Application\\brave.exe",
+      "binding": {
+        "kind": "single",
+        "interface": {
+          "id": "{01E342CD-CC6E-4FBD-B4EB-86111EBD5285}",
+          "name": "Ethernet",
+          "last_ip": "10.32.234.217",
+          "label": "Ethernet (10.32.234.217)"
+        }
+      },
+      "drain_timeout_secs": 0
+    },
+    {
+      "path": "P:\\SilverPalaceLauncherGlobal\\Launcher.exe",
+      "binding": {
+        "kind": "single",
+        "interface": {
+          "id": "{CE7D98E1-E058-41F4-9455-26C5FB2DE8DB}",
+          "name": "JIO",
+          "last_ip": "192.168.29.57",
+          "label": "JIO (192.168.29.57)"
+        }
+      },
+      "drain_timeout_secs": 0
+    },
+    {
+      "path": "P:\\SilverPalaceLauncherGlobal\\1.2.8.2345\\SilverPalaceLauncherGlobal.exe",
+      "binding": {
+        "kind": "single",
+        "interface": {
+          "id": "{01E342CD-CC6E-4FBD-B4EB-86111EBD5285}",
+          "name": "Ethernet",
+          "last_ip": "10.32.234.217",
+          "label": "Ethernet (10.32.234.217)"
+        }
+      },
+      "drain_timeout_secs": 0
+    }
+  ]
+}
